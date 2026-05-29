@@ -1,0 +1,18 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Build output
+dist/
+build/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Project data (created at runtime on user's machine)
+DiskMonitorData/
